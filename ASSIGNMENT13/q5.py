@@ -5,6 +5,7 @@
 # 260 First Class
 # 50 Second Class
 # <50-Fail
+
 def CalculateGrade(Marks):
     if Marks >= 75:
         return "Distinction"
